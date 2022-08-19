@@ -1,3 +1,2 @@
-# Welcome to the Dummy-Guide-To-Privacy wiki!
+# Welcome to the Dummy-Guide-To-Privacy-And-Security !
 
-Testing
