@@ -1,2 +1,2 @@
-# Welcome to the Dummy-Guide-To-Privacy-And-Security !
+# Welcome to the Dummy Guide To Privacy And Security !
 
